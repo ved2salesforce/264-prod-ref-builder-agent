@@ -6,4 +6,8 @@ public with sharing class ProdOnlyHelper {
        public static String farewell(String name) {
            return 'Goodbye ' + name;
        }
+
+       public static String echo(String name) {
+           return name + name;
+       }
    }
